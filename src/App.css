@@ -1,0 +1,18 @@
+div[style*="position: relative"]:hover div {
+  opacity: 1 !important;
+}
+
+.about-section img {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.stats-grid .card {
+  padding: 25px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+.stats-grid .card:hover {
+  transform: translateY(-5px);
+}
